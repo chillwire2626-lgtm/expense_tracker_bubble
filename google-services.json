@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798270718935",
+    "project_id": "expense-bubbles-new",
+    "storage_bucket": "expense-bubbles-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798270718935:android:b72f1da1bd9208ebc28192",
+        "android_client_info": {
+          "package_name": "com.expense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhowD8wvgSujYi13AWmDYW_ca3oE0X3-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
