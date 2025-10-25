@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:798270718935:android:b72f1da1bd9208ebc28192",
         "android_client_info": {
-          "package_name": "com.expense"
+          "package_name": "com.expensebubbles.tracker"
         }
       },
       "oauth_client": [],

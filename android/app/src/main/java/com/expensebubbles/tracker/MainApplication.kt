@@ -1,4 +1,4 @@
-package com.expense
+package com.expensebubbles.tracker
 
 import android.app.Application
 import com.facebook.react.PackageList

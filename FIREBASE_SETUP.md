@@ -13,7 +13,7 @@ This guide will help you set up Firebase Authentication and Firestore for your E
 ## Step 2: Add Android App
 
 1. In your Firebase project, click "Add app" and select Android
-2. Enter package name: `com.expense` (or your app's package name)
+2. Enter package name: `com.expensebubbles.tracker` (or your app's package name)
 3. Enter app nickname: `Expense Bubbles`
 4. Click "Register app"
 5. Download the `google-services.json` file
@@ -22,7 +22,7 @@ This guide will help you set up Firebase Authentication and Firestore for your E
 ## Step 3: Add iOS App (if developing for iOS)
 
 1. Click "Add app" and select iOS
-2. Enter bundle ID: `com.expense` (or your app's bundle ID)
+2. Enter bundle ID: `com.expensebubbles.tracker` (or your app's bundle ID)
 3. Enter app nickname: `Expense Bubbles`
 4. Click "Register app"
 5. Download the `GoogleService-Info.plist` file

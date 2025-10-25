@@ -1,4 +1,4 @@
-package com.expense
+package com.expensebubbles.tracker
 
 import android.os.Bundle;
 import com.facebook.react.ReactActivity
